@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .dark {
+    color-scheme: dark;
+  }
+
+  .dark body {
+    background-color: #0e1621;
+    color: #ffffff;
+  }
+
+  .dark input,
+  .dark textarea,
+  .dark select {
+    color: #ffffff;
+  }
+
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: #8b9bab;
+  }
+
+  /* Fix Chrome/Edge white autofill background in dark mode */
+  .dark input:-webkit-autofill,
+  .dark input:-webkit-autofill:hover,
+  .dark input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff;
+    -webkit-box-shadow: 0 0 0px 1000px #283542 inset;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(139, 155, 171, 0.35);
+    border-radius: 9999px;
+  }
+}
+
+.tg-wallpaper {
+  background-color: #e6ebee;
+  background-image: radial-gradient(rgba(82, 163, 232, 0.12) 1px, transparent 1px),
+    radial-gradient(rgba(16, 185, 129, 0.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.dark .tg-wallpaper {
+  background-color: #0e1621;
+  background-image: radial-gradient(rgba(82, 163, 232, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(139, 155, 171, 0.05) 1px, transparent 1px);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
